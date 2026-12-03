@@ -2,7 +2,7 @@ name: Daily check in
 
 on:
   schedule:
-    - cron: "18 17 * * *" # scheduled at 18:00 (PST) / 02:00 (UTC) everyday
+    - cron: "16 18 * * *" # scheduled at 11:16 (PCT) / 06:16 (UTC) everyday
   workflow_dispatch:
 
 permissions: {}
