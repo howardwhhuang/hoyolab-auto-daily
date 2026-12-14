@@ -23,7 +23,7 @@ const endpoints = {
   hsr: 'https://sg-public-api.hoyolab.com/event/luna/os/sign?act_id=e202303301540311',
   hi3: 'https://sg-public-api.hoyolab.com/event/mani/sign?act_id=e202110291205111',
   tot: 'https://sg-public-api.hoyolab.com/event/luna/os/sign?act_id=e202202281857121',
-  pp:  'https://sg-act-public-api.hoyolab.com/event/luna/hyg/os/sign?act_id=e202611201450041',
+  hyg: 'https://sg-act-public-api.hoyolab.com/event/luna/hyg/os/sign?act_id=e202611201450041',
 }
 
 let hasErrors = false
